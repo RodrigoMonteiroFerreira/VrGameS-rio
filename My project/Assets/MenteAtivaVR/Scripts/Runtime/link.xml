@@ -1,0 +1,7 @@
+<linker>
+  <!-- Tipos do XR Interaction Toolkit adicionados por reflexão aos canvases (WorldUI.ConfigureForXR). -->
+  <assembly fullname="Unity.XR.Interaction.Toolkit">
+    <type fullname="UnityEngine.XR.Interaction.Toolkit.UI.TrackedDeviceGraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.XR.Interaction.Toolkit.UI.XRUIInputModule" preserve="all" />
+  </assembly>
+</linker>
